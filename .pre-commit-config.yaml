@@ -26,7 +26,7 @@ repos:
         types_or: ['python']
 
   - repo: 'https://github.com/jendrikseipp/vulture'
-    rev: 'v2.16'
+    rev: 'v2.17'
     hooks:
       # Scope and min_confidence live in `[tool.vulture]` in pyproject.toml,
       # because the hook runs with `pass_filenames: false`.
